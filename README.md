@@ -1,2 +1,36 @@
 # OOP
 Object Oriented Programming
+
+## Classes
+
+A Class is a blueprint for creating the objects 
+ 
+## Objects 
+
+An object is an instance of the class
+
+## Constructor 
+
+A constructor is a special method(function) that has the same name as class which runs automatically when an object created to set the the inital values 
+
+## Encapsulation
+
+Bundling up same related data into a class is called encapsulation 
+
+### Access Specifier
+
+- Private(Accessible only in the class)
+- Public(Accessible anywhere in the code)
+- Protected(Accessible in the same class as well as child class)
+
+### Getter Setter
+
+- To assign value to a private variable we use the setter method 
+- To fetch value from a private variable we use the getter method
+
+## Abstraction
+
+We cannot create an object of the abstract class It will throw an error 
+## Polymorphism
+
+## Inheritance
