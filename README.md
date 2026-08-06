@@ -3,7 +3,8 @@ Object Oriented Programming
 
 ## Procedural Programming and OOP
 
-Procedural programming a function based programming
+Procedural programming a function based programming which was complex to understand and decrease readability
+
 ## Classes
 
 A Class is a blueprint for creating the objects 
@@ -12,9 +13,17 @@ A Class is a blueprint for creating the objects
 
 An object is an instance of the class
 
+### Methods and Attributes 
+
+A function present inside a class is called a method and we call it using then . d o t     Variables inside a class are called attributes 
+
 ## Constructor 
 
-A constructor is a special method(function) that has the same name as class which runs automatically when an object created to set the the inital values 
+A constructor is a special method(function) that has the same name as class which runs automatically when an object created to set the the inital values. The constructor return type is void
+
+### Constuctor Overloading 
+
+Making more than one constructor in the same class is called customer overloading
 
 ## Encapsulation
 
@@ -37,3 +46,8 @@ We cannot create an object of the abstract class It will throw an error
 ## Polymorphism
 
 ## Inheritance
+
+Allowing One class to reuse methods and attribute 
+
+###Multilevel Inheritance 
+###Mutiple Inheritance
