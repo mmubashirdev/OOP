@@ -1,6 +1,9 @@
 # OOP
 Object Oriented Programming
 
+## Procedural Programming and OOP
+
+Procedural programming a function based programming
 ## Classes
 
 A Class is a blueprint for creating the objects 
