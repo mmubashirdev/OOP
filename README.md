@@ -43,11 +43,29 @@ Bundling up same related data into a class is called encapsulation
 ## Abstraction
 
 We cannot create an object of the abstract class It will throw an error 
+
 ## Polymorphism
+
+Polymorphism mean many form 
 
 ## Inheritance
 
 Allowing One class to reuse methods and attribute 
 
-###Multilevel Inheritance 
-###Mutiple Inheritance
+### Multilevel Inheritance 
+
+Parent -> Child -> Grandchild
+
+### Mutiple Inheritance
+
+    	A
+       / \
+      B   C
+       \ /
+    	D
+
+Diamond Problem
+
+To fix this problem we will extent the class with  virtual keyword  and this way ambiquity will be removed, compiler will no longer be confused
+
+
